@@ -21,21 +21,7 @@ Hello, World!
 ## Result
 Here is the Python program, output, and result for **Datatypes-Read and Print a String in Python**:
 
-### Program
 
-```python
-men_stepped_on_the_moon = input("Enter a string: ")
-print(men_stepped_on_the_moon)
-
-```
-
-### Output
-
-```text
-Enter a string: Hello, World!
-Hello, World!
-
-```
 
 ### Result
 
