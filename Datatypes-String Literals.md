@@ -9,7 +9,34 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
-
+~~~
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+~~~
 ## Output
-
+~~~
+Enter a string: Hello, World!
+Hello, World!
+~~~
 ## Result
+Here is the Python program, output, and result for **Datatypes-Read and Print a String in Python**:
+
+### Program
+
+```python
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+
+```
+
+### Output
+
+```text
+Enter a string: Hello, World!
+Hello, World!
+
+```
+
+### Result
+
+Thus, the Python program to read a string from the user using `input()`, store it in the variable `men_stepped_on_the_moon`, and print its value was successfully written and executed, and the output was verified.
