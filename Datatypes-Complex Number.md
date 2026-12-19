@@ -33,28 +33,7 @@ Imaginary part: 4.0
 ## Result
 Here is the Python program, output, and result for **Datatypes-Complex Number Creation in Python**:
 
-### Program
 
-```python
-a = int(input("Enter the real part: "))
-b = int(input("Enter the imaginary part: "))
-
-x = complex(a, b)
-
-print("Complex number:", x)
-print("Real part:", x.real)
-print("Imaginary part:", x.imag)
-
-```
-
-### Output
-
-```text
-Enter the real part: 3
-Enter the imaginary part: 4
-Complex number: (3+4j)
-Real part: 3.0
-Imaginary part: 4.0
 
 ```
 
