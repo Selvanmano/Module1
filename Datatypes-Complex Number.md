@@ -33,10 +33,3 @@ Imaginary part: 4.0
 ## Result
 Here is the Python program, output, and result for **Datatypes-Complex Number Creation in Python**:
 
-
-
-```
-
-### Result
-
-Thus, the Python program to read two integers, create a complex number using `complex()`, and display the complex number along with its real and imaginary parts was successfully written and executed, and the output was verified.
